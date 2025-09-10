@@ -1,0 +1,82 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+  background-color: rgb(238, 236, 236);
+  margin: 0;
+}
+.welcome{
+     background: url(ffy0rpydklzcgymn5xz9.avif);
+     background-repeat: no-repeat;
+     background-size: cover;
+     margin: 0;
+     text-align: center;   
+     padding: 10px;
+     color: white;
+     padding: 60px 20px;
+     font-family: "Roboto", sans-serif;
+     width: 100%;
+     height: 300px;
+}
+.welcome h1{
+   background-color: rgba(0, 0, 0, 0.5); 
+   background-blend-mode: darken;
+   padding: 10px;
+   width: 50%;
+   position: relative;
+   top: -70px ;
+   left: 20%;
+}
+#subtitle{
+    background-color: rgba(0, 0, 0, 0.5); 
+    background-blend-mode: darken;
+    padding: 10px;
+    width: 50%;
+    position: relative;
+    top: -70px ;
+    left: 20%;
+}
+.feature{
+      border: 2px #e84716 solid;
+      width: 80% ;
+      margin:20px auto;
+      text-align: center;  
+     font-family: "Roboto", sans-serif;
+}
+.section-text{
+     text-align: center;  
+     font-family: "Roboto", sans-serif;
+     margin: 40px 0;
+}
+.booking fieldset h2{
+     text-align: center;  
+     font:normal bold 24px "Roboto", sans-serif;
+     text-decoration:underline black solid;
+}
+.booking fieldset{
+    font:italic bold 16px serif;
+     width: 60% ;
+     margin:20px auto;
+}
+.booking input
+,.booking select{
+    width: 100%;
+    font-weight: bold;
+}
+.booking button{
+    width: 100%;
+    background-color:#e84716;
+    padding: 10px;
+    border: none;
+    color: white;
+    font-weight: bold;
+}
+footer{
+     width: 100%;
+    background-color:#e84716;
+    padding: 5px;
+    border: none;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+}
